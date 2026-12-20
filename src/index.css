@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #172033;
+  background: #f8fafc;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, textarea { font: inherit; }
+
+.scrollbar-hidden::-webkit-scrollbar { display: none; }
+.scrollbar-hidden { scrollbar-width: none; }
+
+.report-content h1,
+.report-content h2,
+.report-content h3 { color: #172033; font-weight: 700; margin: 1.25rem 0 .55rem; }
+.report-content h1 { font-size: 1.35rem; }
+.report-content h2 { font-size: 1.15rem; }
+.report-content h3 { font-size: 1rem; }
+.report-content p { margin: .65rem 0; line-height: 1.75; }
+.report-content ul { list-style: disc; margin-left: 1.25rem; }
+.report-content li { margin: .35rem 0; line-height: 1.65; }
